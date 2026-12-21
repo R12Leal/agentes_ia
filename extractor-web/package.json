@@ -1,0 +1,20 @@
+{
+  "name": "extractor-web",
+  "version": "1.0.0",
+  "description": "Web que convierte documentos TXT o PDF en JSON con un agente de IA",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=../.env server.js",
+    "dev": "node --env-file-if-exists=../.env --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@hono/node-server": "^2.1.13",
+    "hono": "^5.0.4",
+    "unpdf": "^3.1.0"
+  }
+}

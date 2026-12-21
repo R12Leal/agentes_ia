@@ -1,0 +1,25 @@
+PANADERÍA LA ESPIGA S.L.
+CIF: B12345678
+C/ del Horno 14, 46001 Valencia
+Tel. 960 000 000 - pedidos@laespiga.example
+
+FACTURA Nº 2026-0457
+Fecha de emisión: 15/12/2026
+Vencimiento: 14/01/2027
+
+Cliente:
+Cafetería El Rincón
+NIF: B87654321
+Av. del Puerto 230, 46023 Valencia
+
+Concepto                         Cant.   Precio     Importe
+Barra de pan rústico              120    0,85 €     102,00 €
+Croissant de mantequilla           60    1,10 €      66,00 €
+Tarta de manzana (entera)           4   18,50 €      74,00 €
+
+Base imponible:                                     242,00 €
+IVA (10%):                                           24,20 €
+TOTAL:                                              266,20 €
+
+Forma de pago: transferencia bancaria a 30 días.
+Observaciones: entrega los martes y viernes antes de las 7:00.

@@ -1,0 +1,17 @@
+{
+  "name": "extractor-agente",
+  "version": "1.0.0",
+  "description": "Agente que convierte documentos TXT o PDF en JSON",
+  "type": "module",
+  "main": "extractor.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "ejemplo": "node --env-file-if-exists=../.env extractor.js factura_ejemplo.txt"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "unpdf": "^3.1.0"
+  }
+}

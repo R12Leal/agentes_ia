@@ -1,0 +1,9 @@
+node_modules/
+.env
+__pycache__/
+*.pyc
+# Resultados generados por los extractores
+*.json
+!package.json
+!package-lock.json
+.DS_Store

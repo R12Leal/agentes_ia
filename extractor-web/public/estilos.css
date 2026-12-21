@@ -1,0 +1,128 @@
+/* Variables CSS: cambia los colores aquí y se aplican en toda la página */
+:root {
+  --fondo: #f6f5f1;
+  --tarjeta: #ffffff;
+  --texto: #1f2328;
+  --suave: #626a73;
+  --borde: #d9d7cf;
+  --acento: #2f5bd3;
+  --acento-oscuro: #2348ad;
+  --error: #b42318;
+  --radio: 12px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+header h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: -0.02em; }
+header p { margin: 0 0 28px; color: var(--suave); }
+
+form {
+  display: grid;
+  gap: 18px;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 22px;
+}
+
+.zona {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 34px 16px;
+  border: 2px dashed var(--borde);
+  border-radius: var(--radio);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.zona:hover, .zona.encima { border-color: var(--acento); background: #f1f4fd; }
+.zona.con-archivo { border-style: solid; border-color: var(--acento); }
+.zona-icono { font-size: 1.8rem; color: var(--acento); }
+.zona small { color: var(--suave); }
+
+.campo { display: grid; gap: 6px; font-weight: 600; font-size: 0.95rem; }
+.opcional { font-weight: 400; color: var(--suave); }
+
+input[type="text"] {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+}
+input[type="text"]:focus { outline: 2px solid var(--acento); outline-offset: 1px; }
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: var(--acento);
+  color: white;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: var(--acento-oscuro); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button.secundario {
+  background: transparent;
+  color: var(--acento);
+  border: 1px solid var(--borde);
+  padding: 7px 12px;
+  font-size: 0.9rem;
+}
+button.secundario:hover { background: #f1f4fd; }
+
+.estado { margin: 20px 0 0; color: var(--suave); }
+.estado.cargando::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 8px;
+  vertical-align: -2px;
+  border: 2px solid var(--borde);
+  border-top-color: var(--acento);
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+}
+.estado.error { color: var(--error); font-weight: 600; }
+
+@keyframes girar { to { transform: rotate(360deg); } }
+
+#resultado { margin-top: 28px; }
+.resultado-cabecera { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.resultado-cabecera h2 { margin: 0; font-size: 1.25rem; }
+.acciones { display: flex; gap: 8px; }
+
+pre {
+  margin: 12px 0;
+  padding: 18px;
+  background: #1e2228;
+  color: #e6e6e6;
+  border-radius: var(--radio);
+  overflow: auto;
+  max-height: 520px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+/* Colores del JSON (las clases las pone app.js) */
+.clave { color: #8cc4ff; }
+.texto { color: #a8dba8; }
+.numero { color: #f5c26b; }
+.literal { color: #e99ad0; }
+
+details { color: var(--suave); font-size: 0.9rem; }
+summary { cursor: pointer; }
+ol { padding-left: 22px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.82rem; }

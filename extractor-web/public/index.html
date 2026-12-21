@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extractor de documentos a JSON</title>
+  <link rel="stylesheet" href="estilos.css">
+  <!-- type="module" permite usar import/export y hace que el script espere a que cargue el HTML -->
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Documento → JSON</h1>
+      <p>Sube un TXT o un PDF y un agente de IA identificará cada dato y lo ordenará en JSON.</p>
+    </header>
+
+    <form id="formulario">
+      <label id="zona" class="zona" for="archivo">
+        <input id="archivo" name="archivo" type="file" accept=".txt,.pdf" hidden>
+        <span class="zona-icono" aria-hidden="true">⇪</span>
+        <span id="zona-texto">Arrastra aquí tu archivo o <u>haz clic para elegirlo</u></span>
+        <small>TXT o PDF con texto, hasta 5 MB</small>
+      </label>
+
+      <label class="campo">
+        Campos obligatorios <span class="opcional">(opcional, separados por comas)</span>
+        <input id="campos" name="campos" type="text" placeholder="numero_factura, fecha_emision, total">
+      </label>
+
+      <button id="boton" type="submit" disabled>Extraer datos</button>
+    </form>
+
+    <p id="estado" class="estado" role="status" hidden></p>
+
+    <section id="resultado" hidden>
+      <div class="resultado-cabecera">
+        <h2>Resultado</h2>
+        <div class="acciones">
+          <button id="copiar" type="button" class="secundario">Copiar</button>
+          <button id="descargar" type="button" class="secundario">Descargar .json</button>
+        </div>
+      </div>
+      <pre id="json"></pre>
+      <details id="detalle-pasos">
+        <summary>Ver los pasos del agente</summary>
+        <ol id="pasos"></ol>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
