@@ -2,7 +2,7 @@
 
 Mis primeros agentes de IA, de lo más simple a lo más completo. Todos siguen el mismo bucle: el modelo decide qué herramienta usar, el código la ejecuta, le devuelve el resultado y se repite hasta terminar.
 
-La guía que explica el código línea a línea está en el blog: [Aprende JavaScript construyendo un agente de IA](https://r12leal-web.leal-ramses.workers.dev/aprende-javascript-agente-ia/).
+La guía que explica el código línea a línea está en el blog: [Aprende JavaScript construyendo un agente de IA](https://r12leal.me/aprende-javascript-agente-ia/).
 
 ## Proyectos
 
